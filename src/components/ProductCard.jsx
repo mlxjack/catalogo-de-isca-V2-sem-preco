@@ -4,6 +4,7 @@ import { getColorImage } from '../utils/colorHelper';
 import { getVariedCoverImage } from '../utils/lureColorImages';
 import { getLureShapeCategoryLabel } from '../utils/lureShapeCategories';
 import { getColorDiscountPct, getProductMaxDiscountPct } from '../utils/blackNovember';
+import { getQueimaColors } from '../utils/queima';
 
 export default function ProductCard({ product }) {
   const mainImage = getVariedCoverImage(product) || product.images[0] || `${import.meta.env.BASE_URL}logo.png`;
@@ -18,6 +19,9 @@ export default function ProductCard({ product }) {
   return (
     <article className="product-card">
       <div className="product-card-media">
+        {maxDiscount === 0 && getQueimaColors(product.id).length > 0 && (
+          <span className="queima-ribbon">Queima de Estoque</span>
+        )}
         {maxDiscount > 0 && (
           <span className="bn-ribbon">{maxDiscount >= 30 ? `até -${maxDiscount}%` : `-${maxDiscount}%`}</span>
         )}
