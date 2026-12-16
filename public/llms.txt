@@ -1,0 +1,104 @@
+# Chumbada Oficial — Catálogo de Iscas
+
+> Iscas soft: camarões, shads, grubs e outras iscas artificiais macias, em várias cores. Catálogo online da Chumbada Oficial, fabricante brasileira de equipamento de pesca. Venda direta da fábrica só para lojistas (atacado, com CNPJ).
+
+Esta é a versão **sem preços**, para consulta de produtos. Os preços de atacado aparecem na loja B2B para lojistas aprovados.
+
+Todos os catálogos da Chumbada: https://catalogos.chumbada.com.br/ (resumo para IA: https://catalogos.chumbada.com.br/llms.txt)
+
+## Produtos (70)
+
+O catálogo é uma aplicação em JavaScript; os links abaixo abrem cada produto direto. Cores, SKUs e variações de cada produto estão em https://catalogos.chumbada.com.br/search-index.json (campo `k`).
+
+- [Isca Artificial AjiAero](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajiaero)
+- [Isca Artificial AjiDorome](https://iscas.chumbada.com.br/#/product/isca-artificial-ajidorome)
+- [Isca Artificial AjiEgg](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajiegg)
+- [Isca Artificial AjiGrub](https://iscas.chumbada.com.br/#/product/isca-artificial-ajigrub)
+- [Isca Artificial AjiKoka](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajikoka)
+- [Isca Artificial AjiMembrana](https://iscas.chumbada.com.br/#/product/isca-artificial-ajimembrana)
+- [Isca Artificial AjiMimizu](https://iscas.chumbada.com.br/#/product/isca-artificial-ajimimizu)
+- [Isca Artificial AjiMushi](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajimushi)
+- [Isca Artificial AjiShrimp](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajishirimp)
+- [Isca Artificial Bait Boss](https://iscas.chumbada.com.br/#/product/isca-artificial-bait-boss)
+- [Isca Artificial Batelouca](https://iscas.chumbada.com.br/#/product/isca-artificial-batelouca)
+- [Isca Artificial Boom Paddle](https://iscas.chumbada.com.br/#/product/isca-artificial-boom-paddle)
+- [Isca Artificial Bubble Tube](https://iscas.chumbada.com.br/#/product/isca-artificial-bubble-tube)
+- [Isca Artificial Camarao Jig Head Articulado](https://iscas.chumbada.com.br/#/product/isca-artificial-camarao-jig-head-articulado)
+- [Isca Artificial Camarao Offset Articulado](https://iscas.chumbada.com.br/#/product/isca-artificial-camarao-offset-articulado)
+- [Isca Artificial Camarão Articulado](https://iscas.chumbada.com.br/#/product/isca-artificial-camarao-articulado)
+- [Isca Artificial Camarão Chiclete](https://iscas.chumbada.com.br/#/product/isca-artificial-camarao-chiclete)
+- [Isca Artificial Dança D'Água](https://iscas.chumbada.com.br/#/product/isca-artificial-danca-dagua)
+- [Isca Artificial Grub](https://iscas.chumbada.com.br/#/product/isca-artificial-grub)
+- [Isca Artificial Linguado](https://iscas.chumbada.com.br/#/product/isca-artificial-linguado)
+- [Isca Artificial Pitu](https://iscas.chumbada.com.br/#/product/isca-artificial-pitu)
+- [Isca Artificial Sapinho Costela](https://iscas.chumbada.com.br/#/product/isca-artificial-sapinho-costela)
+- [Isca Artificial Sapo Estica](https://iscas.chumbada.com.br/#/product/isca-artificial-sapo-estica)
+- [Isca Artificial Serelepe](https://iscas.chumbada.com.br/#/product/isca-artificial-serelepe)
+- [Isca Artificial Shad Gaikotsu](https://iscas.chumbada.com.br/#/product/isca-artificial-shad-gaikotsu)
+- [Isca Artificial Shad Padoru](https://iscas.chumbada.com.br/#/product/isca-artificial-shad-padoru)
+- [Isca Artificial Tatsumaki](https://iscas.chumbada.com.br/#/product/isca-artificial-tatsumaki)
+- [Isca Artificial ViperBug](https://iscas.chumbada.com.br/#/product/isca-artificial-viperbug)
+- [Kit Anteninha Átomo 11mm - 2 Unidades](https://iscas.chumbada.com.br/#/product/kit-anteninha-2-unidades)
+- [Kit Isca Artificial Aji Nagare](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-aji-nagare)
+- [Kit Isca Artificial AjiBall](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajineedle-1)
+- [Kit Isca Artificial AjiBeast](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajibeast)
+- [Kit Isca Artificial AjiFukura](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-aji-fukura)
+- [Kit Isca Artificial AjiHane](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajihane)
+- [Kit Isca Artificial AjiKaze](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajikaze)
+- [Kit Isca Artificial AjiMizu](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajimizu)
+- [Kit Isca Artificial AjiNeedle](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajineedle)
+- [Kit Isca Artificial AjiRing](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajiring)
+- [Kit Isca Artificial AjiSho](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajisho)
+- [Kit Isca Artificial AjiStingV](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajistingv)
+- [Kit Isca Artificial AjiTwin](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-ajitwin)
+- [Kit Isca Artificial Belly Fluke](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-belly-fluke)
+- [Kit Isca Artificial Claw Strike](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-claw-strike)
+- [Kit Isca Artificial Double Grub](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-double-grub)
+- [Kit Isca Artificial Easy Drift](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-easy-drift)
+- [Kit Isca Artificial FatFish](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-fatfish)
+- [Kit Isca Artificial FatWorm](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-fatworm)
+- [Kit Isca Artificial FiloTail](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-filotail)
+- [Kit Isca Artificial Folha](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-folha)
+- [Kit Isca Artificial Garra Braba](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-garra-brava)
+- [Kit Isca Artificial Gfluke](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-gfluke)
+- [Kit Isca Artificial Grilo](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-grilo)
+- [Kit Isca Artificial LacraWorm](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lacraworm-copia)
+- [Kit Isca Artificial Lagartail](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lagartail)
+- [Kit Isca Artificial Lagartixa](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lagartixa)
+- [Kit Isca Artificial Lagostim](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lagostim)
+- [Kit Isca Artificial LegFrog](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-legfrog)
+- [Kit Isca Artificial Lesma](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lesma)
+- [Kit Isca Artificial LightHane](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-lighthane)
+- [Kit Isca Artificial Mini Paddle](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-mini-paddle)
+- [Kit Isca Artificial Morceguinho](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-morceguinho)
+- [Kit Isca Artificial Mustache Grub](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-mustache-grub)
+- [Kit Isca Artificial Pepino do Mar](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-pepino-do-mar)
+- [Kit Isca Artificial SnakeTail](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-snaketail)
+- [Kit Isca Artificial Tip Worm](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-tipworm)
+- [Kit Isca Artificial Tornado Worm](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-tornado-worm)
+- [Kit Isca Artificial VibraWorm](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-vibraworm)
+- [Kit Isca Artificial Wave Grub](https://iscas.chumbada.com.br/#/product/kit-isca-artificial-wave-grub)
+- [Kit Soft Hattlin](https://iscas.chumbada.com.br/#/product/kit-soft-hattlin)
+- [Pincho Jig de Treino](https://iscas.chumbada.com.br/#/product/pincho-jig-de-treino)
+
+## Como comprar
+
+- **Lojistas e distribuidores (atacado):** a venda direta da fábrica é só para empresas, pela loja B2B https://chumbadas.com.br.
+  1. Faça o cadastro da loja com CNPJ em https://chumbadas.com.br/account/register.
+  2. Depois que o cadastro é aprovado, os preços e o botão de compra aparecem na loja.
+  3. Pedido mínimo de R$ 900,00.
+  - Passo a passo: https://chumbadas.com.br/pages/processo-de-compras
+- **Pescador (consumidor final):** compre os produtos oficiais nos marketplaces:
+  - Mercado Livre: https://lista.mercadolivre.com.br/chumbada-oficial
+  - Shopee: https://shopee.com.br/search?keyword=chumbada%20oficial
+- Os catálogos são vitrines: não têm carrinho nem checkout.
+
+## Contato
+
+- WhatsApp comercial: +55 11 94190-0602 (https://wa.me/5511941900602)
+- E-mail: comercial@chumbada.com.br
+- Site institucional: https://chumbada.com.br
+- Instagram: https://www.instagram.com/chumbada_oficial/
+- YouTube: https://www.youtube.com/@CHUMBADAOFICIAL
+
+_Atualizado em 2026-12-09._
